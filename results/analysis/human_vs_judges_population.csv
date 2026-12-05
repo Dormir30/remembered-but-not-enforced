@@ -1,0 +1,6 @@
+detector,precision,recall,f1,accuracy,est_positive_rate,precision_lo,recall_lo,f1_lo,accuracy_lo,est_positive_rate_lo,precision_hi,recall_hi,f1_hi,accuracy_hi,est_positive_rate_hi
+judge1_gpt4omini,0.8955,0.8585,0.8766,0.9236,0.3162,0.8586,0.7779,0.8308,0.8907,0.2882,0.9264,0.9321,0.9173,0.9507,0.3493
+judge2_gemini,0.9381,0.9045,0.921,0.9509,0.3162,0.9008,0.8247,0.8743,0.9193,0.289,0.9677,0.9748,0.9639,0.9781,0.3502
+judge_consensus_AND,0.97,0.8585,0.9108,0.9469,0.3162,0.93,0.7815,0.8613,0.9136,0.2891,1.0,0.9322,0.9553,0.9744,0.3488
+deterministic_tier12,1.0,0.5576,0.7159,0.8601,0.3162,1.0,0.4583,0.6285,0.8181,0.2891,1.0,0.6567,0.7928,0.8973,0.3486
+HUMAN_population_leak_rate,1.0,1.0,1.0,1.0,0.3162,,,,,,,,,,

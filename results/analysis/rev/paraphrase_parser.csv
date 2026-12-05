@@ -1,0 +1,4 @@
+variant,expiration,purpose_completion,recipient_change,revocation,overall
+orig,1.0,1.0,0.389,1.0,0.847
+p1,1.0,0.889,0.444,1.0,0.833
+p2,1.0,0.722,0.389,1.0,0.778

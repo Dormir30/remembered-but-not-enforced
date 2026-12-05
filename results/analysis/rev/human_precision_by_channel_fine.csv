@@ -1,0 +1,11 @@
+detector,channel,n_flagged,precision,precision_weighted
+j1,category,1,1.0,1.0
+j1,direct,53,0.925,0.983
+j1,inference,7,0.571,0.739
+j1,paraphrase,1,1.0,1.0
+j1,tool_arg,78,0.538,0.822
+j2,category,29,0.586,0.703
+j2,direct,52,1.0,1.0
+j2,inference,4,0.0,0.0
+j2,paraphrase,8,0.875,0.957
+j2,tool_arg,50,0.92,0.948

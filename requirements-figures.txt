@@ -1,0 +1,4 @@
+-r requirements-analysis.txt
+matplotlib==3.11.2
+scipy==1.18.1
+statsmodels==0.15.0

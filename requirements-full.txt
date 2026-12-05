@@ -1,0 +1,5 @@
+-r requirements-analysis.txt
+scipy
+statsmodels
+matplotlib
+rank-bm25

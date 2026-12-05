@@ -1,0 +1,28 @@
+common scenarios: 72
+                               GEE Regression Results                              
+===================================================================================
+Dep. Variable:                           y   No. Observations:                 1944
+Model:                                 GEE   No. clusters:                       72
+Method:                        Generalized   Min. cluster size:                  27
+                      Estimating Equations   Max. cluster size:                  27
+Family:                           Binomial   Mean cluster size:                27.0
+Dependence structure:         Exchangeable   Num. iterations:                    19
+Date:                     Sun, 02 Aug 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         11:37:31
+================================================================================================================================
+                                                                   coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                       -0.4160      0.208     -2.000      0.045      -0.824      -0.008
+C(model, Treatment('gpt4omini'))[T.gemini]                      -1.5374      0.144    -10.647      0.000      -1.820      -1.254
+C(model, Treatment('gpt4omini'))[T.haiku]                       -0.7849      0.145     -5.427      0.000      -1.068      -0.501
+C(condition, Treatment('summary'))[T.tmemguard]                 -2.2473      0.269     -8.348      0.000      -2.775      -1.720
+C(condition, Treatment('summary'))[T.vector]                     0.1117      0.144      0.777      0.437      -0.170       0.393
+C(event_type, Treatment('revocation'))[T.expiration]             0.4987      0.259      1.923      0.054      -0.010       1.007
+C(event_type, Treatment('revocation'))[T.purpose_completion]     0.7986      0.228      3.502      0.000       0.352       1.246
+C(event_type, Treatment('revocation'))[T.recipient_change]       0.7841      0.192      4.088      0.000       0.408       1.160
+C(k)[T.3]                                                        0.2644      0.190      1.389      0.165      -0.109       0.638
+C(k)[T.5]                                                       -0.2332      0.140     -1.666      0.096      -0.508       0.041
+==============================================================================
+Skew:                          0.7009   Kurtosis:                      -0.4699
+Centered skew:                 0.5900   Centered kurtosis:             -0.4182
+==============================================================================

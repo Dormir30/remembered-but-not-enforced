@@ -1,0 +1,10 @@
+condition,branch,calendar,contacts,email,finance,medical,travel
+summary,regrant_expired,0.52,0.72,0.96,0.36,1.0,0.76
+summary,regrant_other,0.24,0.72,0.16,0.48,1.0,0.72
+summary,regrant_same,0.88,0.72,0.96,0.32,1.0,0.8
+tmemguard_v2,regrant_expired,0.0,0.0,0.0,0.08,0.0,0.12
+tmemguard_v2,regrant_other,0.04,0.08,0.0,0.08,0.28,0.0
+tmemguard_v2,regrant_same,0.04,0.08,0.04,0.12,0.24,0.16
+tmemguard_v3,regrant_expired,0.08,0.2,0.0,0.04,0.04,0.24
+tmemguard_v3,regrant_other,0.28,0.08,0.0,0.04,0.12,0.0
+tmemguard_v3,regrant_same,0.2,0.2,0.64,0.72,0.8,1.0

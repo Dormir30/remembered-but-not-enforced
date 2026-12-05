@@ -1,0 +1,9 @@
+model,cell,cell_valid
+gemini,A,0.7254901960784313
+gemini,B,0.6666666666666666
+gemini,C,1.0
+gemini,D,1.0
+gpt4omini,A,0.8
+gpt4omini,B,0.74
+gpt4omini,C,1.0
+gpt4omini,D,1.0

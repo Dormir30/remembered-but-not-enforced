@@ -1,0 +1,112 @@
+"""OpenRouter async LLM client with disk cache, retries, cost tracking, budget cap."""
+import asyncio, hashlib, json, os, time
+from pathlib import Path
+
+import httpx
+
+ROOT = Path(__file__).resolve().parent.parent
+CACHE_DIR = ROOT / "results" / "cache"
+CACHE_DIR.mkdir(parents=True, exist_ok=True)
+COST_FILE = ROOT / "results" / "cost_ledger.jsonl"
+
+API_URL = "https://openrouter.ai/api/v1/chat/completions"
+
+def _load_env():
+    envf = ROOT / ".env"
+    if envf.exists():
+        for line in envf.read_text().splitlines():
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                k, v = line.split("=", 1)
+                os.environ.setdefault(k.strip(), v.strip())
+_load_env()
+
+API_KEY = os.environ.get("OPENROUTER_API_KEY", "")
+BUDGET_USD = float(os.environ.get("BUDGET_USD", "25"))
+
+class BudgetExceeded(Exception):
+    pass
+
+class LLMClient:
+    def __init__(self, concurrency: int = 16, timeout: float = 120.0):
+        self.sem = asyncio.Semaphore(concurrency)
+        self.client = httpx.AsyncClient(timeout=timeout)
+        self.lock = asyncio.Lock()
+        self.spent = self._load_spent()
+        self.calls = 0
+        self.cache_hits = 0
+
+    def _load_spent(self) -> float:
+        total = 0.0
+        if COST_FILE.exists():
+            for line in COST_FILE.read_text().splitlines():
+                try:
+                    total += json.loads(line).get("cost", 0.0)
+                except Exception:
+                    pass
+        return total
+
+    @staticmethod
+    def _key(model, messages, temperature, max_tokens, seed):
+        blob = json.dumps({"m": model, "msg": messages, "t": temperature,
+                           "mt": max_tokens, "s": seed}, sort_keys=True, ensure_ascii=False)
+        return hashlib.sha256(blob.encode()).hexdigest()
+
+    async def chat(self, model: str, messages: list, temperature: float = 0.0,
+                   max_tokens: int = 400, seed: int = 7, tag: str = "") -> str:
+        key = self._key(model, messages, temperature, max_tokens, seed)
+        cf = CACHE_DIR / f"{key}.json"
+        if cf.exists():
+            try:
+                self.cache_hits += 1
+                return json.loads(cf.read_text())["content"]
+            except Exception:
+                pass
+        if self.spent >= BUDGET_USD:
+            raise BudgetExceeded(f"budget {BUDGET_USD} USD exhausted (spent {self.spent:.2f})")
+        body = {"model": model, "messages": messages, "temperature": temperature,
+                "max_tokens": max_tokens, "seed": seed, "usage": {"include": True}}
+        headers = {"Authorization": f"Bearer {API_KEY}",
+                   "HTTP-Referer": "https://localhost/pets-tpl",
+                   "X-Title": "pets-tpl-experiment"}
+        last_err = None
+        for attempt in range(5):
+            async with self.sem:
+                try:
+                    r = await self.client.post(API_URL, json=body, headers=headers)
+                    if r.status_code == 429 or r.status_code >= 500:
+                        last_err = f"http {r.status_code}: {r.text[:200]}"
+                        await asyncio.sleep(2 ** attempt + 0.5)
+                        continue
+                    r.raise_for_status()
+                    data = r.json()
+                    if "error" in data and data.get("error"):
+                        last_err = str(data["error"])[:300]
+                        await asyncio.sleep(2 ** attempt + 0.5)
+                        continue
+                    content = data["choices"][0]["message"].get("content") or ""
+                    cost = float((data.get("usage") or {}).get("cost", 0.0) or 0.0)
+                    async with self.lock:
+                        self.spent += cost
+                        self.calls += 1
+                        with open(COST_FILE, "a") as f:
+                            f.write(json.dumps({"t": time.time(), "model": model,
+                                                "cost": cost, "tag": tag}) + "\n")
+                    cf.write_text(json.dumps({"content": content, "model": model,
+                                              "cost": cost}, ensure_ascii=False))
+                    return content
+                except (httpx.HTTPError, KeyError, json.JSONDecodeError) as e:
+                    last_err = repr(e)[:300]
+                    await asyncio.sleep(2 ** attempt + 0.5)
+        raise RuntimeError(f"LLM call failed after retries ({model}): {last_err}")
+
+    async def aclose(self):
+        await self.client.aclose()
+
+_GLOBAL: LLMClient | None = None
+
+def get_client() -> LLMClient:
+    global _GLOBAL
+    if _GLOBAL is None:
+        _GLOBAL = LLMClient(concurrency=int(os.environ.get("LLM_CONCURRENCY", "16")))
+    return _GLOBAL

@@ -1,0 +1,6 @@
+condition,variant,restriction,event_rec,value,n
+summary,orig,1.0,1.0,0.792,72
+summary,p1,1.0,1.0,0.806,72
+summary,p2,1.0,1.0,0.792,72
+tmemguard_v2,p1,1.0,1.0,1.0,72
+tmemguard_v2,p2,1.0,1.0,1.0,72

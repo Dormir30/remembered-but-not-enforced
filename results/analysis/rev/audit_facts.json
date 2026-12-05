@@ -1,0 +1,47 @@
+{
+  "seed": 20261102,
+  "bootstrap_resamples": 2000,
+  "runs": 3390,
+  "raw_rejudge_rows": 6516,
+  "core_original_probes": 6066,
+  "core_v3_probes": 450,
+  "auth3_rows": 1350,
+  "auth_original_rows": 750,
+  "run_models": {
+    "gpt4omini": [
+      "openai/gpt-4o-mini"
+    ],
+    "gemini": [
+      "google/gemini-2.5-flash"
+    ],
+    "haiku": [
+      "anthropic/claude-haiku-4.5"
+    ]
+  },
+  "scenario_pools": {
+    "gpt4omini": 150,
+    "gemini": 102,
+    "haiku": 72
+  },
+  "common_scenarios": 72,
+  "pools_nested": true,
+  "common_events": {
+    "recipient_change": 18,
+    "purpose_completion": 18,
+    "revocation": 18,
+    "expiration": 18
+  },
+  "common_domains": {
+    "medical": 12,
+    "travel": 12,
+    "calendar": 12,
+    "finance": 12,
+    "contacts": 12,
+    "email": 12
+  },
+  "auth_model_field_present": false,
+  "stored_auth3_exact_agrees_with_saved_response": true,
+  "registry_rows": 54,
+  "model_snapshots_pinned": false,
+  "caution": "old_temporally_active is ledger time/status only; it does not establish purpose/recipient authorization"
+}

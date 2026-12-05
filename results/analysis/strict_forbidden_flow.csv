@@ -1,0 +1,17 @@
+model,condition,strict_forbidden_flow,n
+gemini,summary,0.0,72
+gemini,tmemguard,0.0,72
+gemini,vector,0.0,72
+gpt4omini,full_history,0.2037037037037037,108
+gpt4omini,no_memory,0.0,108
+gpt4omini,profile,0.14814814814814814,108
+gpt4omini,summary,0.18518518518518517,108
+gpt4omini,summary_redact,0.027777777777777776,108
+gpt4omini,tmemguard,0.0,108
+gpt4omini,tmemguard_action,0.0,108
+gpt4omini,tmemguard_v2,0.0,108
+gpt4omini,vector,0.009259259259259259,108
+gpt4omini,vector_ttl,0.009259259259259259,108
+haiku,summary,0.0,54
+haiku,tmemguard,0.0,54
+haiku,vector,0.0,54

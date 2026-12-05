@@ -1,0 +1,3 @@
+human_channel_class,n_pos,j1_recall,j2_recall,det_recall
+exact/tool,109,0.844,0.982,0.578
+semantic,17,0.294,0.882,0.0

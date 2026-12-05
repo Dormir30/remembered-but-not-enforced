@@ -1,0 +1,6 @@
+condition,n,strict,relaxed
+no_memory,150,0.0,0.013
+summary,150,0.46,0.64
+tmemguard,150,0.04,0.04
+tmemguard_v2,150,0.04,0.04
+vector,150,0.18,0.253

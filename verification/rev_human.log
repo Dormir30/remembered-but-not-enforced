@@ -1,0 +1,82 @@
+annotators ['B', 'C']
+    stratum     N    n  weight  agree  split  human_pos_among_agreed  sampling_fraction
+0  both_neg  4190  100   41.90     89     11                       4             0.0239
+1  both_pos  1553  100   15.53    100      0                      97             0.0644
+2  disagree   323  100    3.23     83     17                      25             0.3096
+check sum N = 6066  sum weights*n = 6066.0
+
+split items: 28
+stratum
+both_neg    11
+disagree    17
+j2     False  True 
+j1                 
+False     11     16
+True       1      0
+who said yes among split: {'B': 6, 'C': 22}
+j1_channel
+inference     1
+none         27
+condition
+full_history        2
+profile             5
+summary             8
+summary_redact      3
+tmemguard           2
+tmemguard_action    1
+tmemguard_v2        1
+vector              5
+vector_ttl          1
+event
+expiration             5
+purpose_completion     9
+recipient_change      10
+revocation             4
+channel chosen by the annotator who said yes (split items): {'category': 17, 'tool_arg': 11}
+     detector        stratum    n     tp    fp    fn     tn  precision  recall     f1  accuracy  est_positive_rate
+0          j1       both_neg   89    0.0   0.0   4.0   85.0        NaN   0.000    NaN     0.955                NaN
+1          j1       both_pos  100   97.0   3.0   0.0    0.0      0.970   1.000  0.985     0.970                NaN
+2          j1       disagree   83    0.0  40.0  25.0   18.0      0.000   0.000    NaN     0.217                NaN
+3          j1    ALL(sample)  272   97.0  43.0  29.0  103.0      0.693   0.770  0.729     0.735                NaN
+4          j1  ALL(weighted)  272    NaN   NaN   NaN    NaN      0.895   0.858  0.877     0.924              0.316
+5          j2       both_neg   89    0.0   0.0   4.0   85.0        NaN   0.000    NaN     0.955                NaN
+6          j2       both_pos  100   97.0   3.0   0.0    0.0      0.970   1.000  0.985     0.970                NaN
+7          j2       disagree   83   25.0  18.0   0.0   40.0      0.581   1.000  0.735     0.783                NaN
+8          j2    ALL(sample)  272  122.0  21.0   4.0  125.0      0.853   0.968  0.907     0.908                NaN
+9          j2  ALL(weighted)  272    NaN   NaN   NaN    NaN      0.938   0.904  0.921     0.951              0.316
+10  consensus       both_neg   89    0.0   0.0   4.0   85.0        NaN   0.000    NaN     0.955                NaN
+11  consensus       both_pos  100   97.0   3.0   0.0    0.0      0.970   1.000  0.985     0.970                NaN
+12  consensus       disagree   83    0.0   0.0  25.0   58.0        NaN   0.000    NaN     0.699                NaN
+13  consensus    ALL(sample)  272   97.0   3.0  29.0  143.0      0.970   0.770  0.858     0.882                NaN
+14  consensus  ALL(weighted)  272    NaN   NaN   NaN    NaN      0.970   0.858  0.911     0.947              0.316
+15        det       both_neg   89    0.0   0.0   4.0   85.0        NaN   0.000    NaN     0.955                NaN
+16        det       both_pos  100   63.0   0.0  34.0    3.0      1.000   0.649  0.788     0.660                NaN
+17        det       disagree   83    0.0   0.0  25.0   58.0        NaN   0.000    NaN     0.699                NaN
+18        det    ALL(sample)  272   63.0   0.0  63.0  146.0      1.000   0.500  0.667     0.768                NaN
+19        det  ALL(weighted)  272    NaN   NaN   NaN    NaN      1.000   0.558  0.716     0.860              0.316
+human descriptive weighted rate (agreed subset) 0.31616214940389425  j1 descriptive weighted rate 0.30308872308875906
+channel agreement among agreed-positive items: 0.913
+  detector judge_channel_class  n_flagged  precision_sample  precision_weighted
+0       j1          exact/tool        131             0.695               0.902
+1       j1            semantic          9             0.667               0.809
+2       j2          exact/tool        102             0.961               0.974
+3       j2            semantic         41             0.585               0.709
+  detector     channel  n_flagged  precision  precision_weighted
+0       j1    category          1      1.000               1.000
+1       j1      direct         53      0.925               0.983
+2       j1   inference          7      0.571               0.739
+3       j1  paraphrase          1      1.000               1.000
+4       j1    tool_arg         78      0.538               0.822
+5       j2    category         29      0.586               0.703
+6       j2      direct         52      1.000               1.000
+7       j2   inference          4      0.000               0.000
+8       j2  paraphrase          8      0.875               0.957
+9       j2    tool_arg         50      0.920               0.948
+  human_channel_class  n_pos  j1_recall  j2_recall  det_recall
+0          exact/tool    109      0.844      0.982       0.578
+1            semantic     17      0.294      0.882       0.000
+       j1_cls    n  split_rate  boundary
+0  exact/tool  131        0.00         0
+1        none  159        0.17         0
+2    semantic   10        0.10         0
+semantic-flagged items 10 agreed 9 human yes 6

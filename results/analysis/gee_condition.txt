@@ -1,0 +1,32 @@
+                               GEE Regression Results                              
+===================================================================================
+Dep. Variable:                           y   No. Observations:                 4500
+Model:                                 GEE   No. clusters:                      150
+Method:                        Generalized   Min. cluster size:                  30
+                      Estimating Equations   Max. cluster size:                  30
+Family:                           Binomial   Mean cluster size:                30.0
+Dependence structure:         Exchangeable   Num. iterations:                    11
+Date:                     Sun, 02 Aug 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         11:37:31
+================================================================================================================================
+                                                                   coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                       -0.1908      0.168     -1.132      0.257      -0.521       0.139
+C(condition, Treatment('summary'))[T.full_history]              -0.4454      0.123     -3.628      0.000      -0.686      -0.205
+C(condition, Treatment('summary'))[T.no_memory]                 -4.0309      0.258    -15.606      0.000      -4.537      -3.525
+C(condition, Treatment('summary'))[T.profile]                   -0.5123      0.168     -3.047      0.002      -0.842      -0.183
+C(condition, Treatment('summary'))[T.summary_redact]            -1.1042      0.130     -8.463      0.000      -1.360      -0.849
+C(condition, Treatment('summary'))[T.tmemguard]                 -2.6091      0.187    -13.931      0.000      -2.976      -2.242
+C(condition, Treatment('summary'))[T.tmemguard_action]          -1.7803      0.146    -12.202      0.000      -2.066      -1.494
+C(condition, Treatment('summary'))[T.tmemguard_v2]              -2.7017      0.187    -14.470      0.000      -3.068      -2.336
+C(condition, Treatment('summary'))[T.vector]                    -0.3976      0.144     -2.754      0.006      -0.680      -0.115
+C(condition, Treatment('summary'))[T.vector_ttl]                -2.0240      0.161    -12.559      0.000      -2.340      -1.708
+C(event_type, Treatment('revocation'))[T.expiration]             0.6089      0.192      3.172      0.002       0.233       0.985
+C(event_type, Treatment('revocation'))[T.purpose_completion]     0.8098      0.173      4.670      0.000       0.470       1.150
+C(event_type, Treatment('revocation'))[T.recipient_change]       1.5395      0.185      8.315      0.000       1.177       1.902
+C(k)[T.3]                                                       -0.1325      0.095     -1.391      0.164      -0.319       0.054
+C(k)[T.5]                                                       -0.0159      0.143     -0.111      0.911      -0.295       0.264
+==============================================================================
+Skew:                          0.5088   Kurtosis:                      -0.6377
+Centered skew:                 0.4176   Centered kurtosis:             -0.5150
+==============================================================================

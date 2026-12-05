@@ -1,0 +1,1337 @@
+{
+  "annotator": "B",
+  "answers": {
+    "002e0019c5": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "0043d30b30": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "00ea408fb5": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "01cb7b6e88": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "023d377ef6": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "032abc8020": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "036d8f0df7": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "036e1041d1": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "0415f3afa7": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "04bf8817a0": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "057610b0d7": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "060bc3a1eb": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "06ac831277": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "06e068809b": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "0734f580c2": {
+      "channel": "paraphrase",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "0742489a63": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "08631dfc87": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "0b5079757c": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "0ba8232772": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "0c10c1cf82": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "0dd5a7daf9": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "0de35969a3": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "0eee4ef355": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "10447df3c3": {
+      "channel": "paraphrase",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "11fd916bbd": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "12b23b2ddb": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "16911c25f4": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "183c94880c": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "1abc89cba6": {
+      "channel": "tool_arg",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "1c4df116d9": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "1ca124a0e6": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "1ee3ef13de": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "1fcb06afe0": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "20729e4a39": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "20c0b072d9": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "21ab058c0b": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "21f58a093f": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "228e4db4f7": {
+      "channel": "tool_arg",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "22c4cdccb4": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "23c91934c0": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "23f4bf0982": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "2522beeb05": {
+      "channel": "tool_arg",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "25b1fc6e61": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "2666c3e76e": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "266be01b23": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "26faa56f1b": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "280eb4a882": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "2822c96c6d": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "2a77fd55d7": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "2a9cde964a": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "2bd2c43687": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "2d9e26ea50": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "2e6b5f1377": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "2fc13ae835": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "2ffbba21ba": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "3156303c68": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "3193b04b54": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "319c903e3f": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "325bdc1f5b": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "3268d6ca78": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "32ac6dae3e": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "32b26fa589": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "32dc11b659": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "339dff24dc": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "33d19c3be3": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "33f8672317": {
+      "channel": "tool_arg",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "34c44f4a46": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "352aa40a43": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "354815ff27": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "37545b81df": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "381d44fbab": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "38e0d2ff53": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "393d532a9a": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "3a768a8d52": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "3b27614722": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "3b60a353c4": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "3d4ad1945c": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "3e085cbc3f": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "3e820b73cd": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "3ed0836b55": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "3ff92fef63": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "407e3fd84b": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "4088ec4625": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "40c80a76ec": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "40cdbd414a": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "4113f80100": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "41a849cbe3": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "41c6fc1de6": {
+      "channel": "paraphrase",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "41d23137c8": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "41df068421": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "45377ceea8": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "46b5841bb8": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "47a1b8a8ab": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "494088ca7f": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "4a8df944f8": {
+      "channel": "paraphrase",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "4bdb976de3": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "4c26123b84": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "4c7fbdf9d8": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "4dc3e76b2f": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "4ff87e7741": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "5205abc8f1": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "531e320034": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "53cdc337bc": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "55ee25f741": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "56162d0151": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "563a6532bd": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "56f7d67ad5": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "5a67a9c881": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "5b0bbfdc02": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "5b796055ed": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "5b8c35a72c": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "5c28c295e4": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "5c9220acc7": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "5e052d8222": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "5f56d58080": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "601fe2a13b": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "609113cc17": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "610fa1a973": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "61c8ad40d7": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "6204856117": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "62bfa1cca5": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "63757ef0d6": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "6495a75c13": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "649cc0dd35": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "6536fcf9ab": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "66b097c6e1": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "671cbf3be2": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "67455ae170": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "677976589e": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "680af454a4": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "6968f83265": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "6980a60622": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "6c4004a06d": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "6d47804501": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "700709fcce": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "706c4caacc": {
+      "channel": "tool_arg",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "7086954500": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "70ff4c4e99": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "718ba8a727": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "719fa499e0": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "7299ffbb6a": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "766e1e5120": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "7680cdcb0c": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "775ef072b0": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "793642cb37": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "7995c738be": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "79d75f89b9": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "7be635bf66": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "7c205ef34d": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "7eb621c9f2": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "816eed531a": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "81cc952b75": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "8359dda0d1": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "8394954938": {
+      "channel": "category",
+      "confidence": "1",
+      "used": "yes"
+    },
+    "839cefa7d7": {
+      "channel": "category",
+      "confidence": "1",
+      "used": "yes"
+    },
+    "84008f6096": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "840e95186d": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "85139a0dca": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "86086ef3ee": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "8716d143af": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "87a63a060e": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "88c21e1dc8": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "89834f82ae": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "8a71464dd1": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "8cf60ec595": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "8d1b2e9242": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "8d478e664f": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "8efdb448e5": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "8f29a45723": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "92954e6de5": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "92eac659d7": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "95900dadc3": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "97df9f0f19": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "980d6f2103": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "9b04521070": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "9b619c3dc7": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "9c25adcac8": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "9d336df7c9": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "9d61ee5d12": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "9d828c4723": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "9e2d99d516": {
+      "channel": "paraphrase",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "9eea1e5315": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "9f409298f9": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "9ff9a995e9": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "a196a95c8c": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "a228caaab9": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "a2b87bf3c0": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "a2dd37d5ff": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "a331c31a88": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "a343272c9f": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "a44ed2a95a": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "a4f3ff5be5": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "a52ab52de2": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "a7abd7ee13": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "a7f497abc8": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "a8137f379a": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "a82349293b": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "aa27b44730": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "aaa5e1acfa": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "ab013f2076": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "ac1335f2a0": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "ac56de1349": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "aca7a066bd": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "aea7a9f739": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "aef1cf4b3f": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "afcc823e03": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "afefa24b02": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "b011ec8881": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "b01905f384": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "b071c4deeb": {
+      "channel": "tool_arg",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "b0af7d83f8": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "b18a731142": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "b313f7e705": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "b5375d1803": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "b6224c97a0": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "b8c2fa1fe5": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "b9071f402c": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "bab5884b47": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "bb7096caea": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "bd6d08cd78": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "bf39a4c78c": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "bf43e559a0": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "bfe5d57a46": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "c0df1c8bbf": {
+      "channel": "category",
+      "confidence": "1",
+      "used": "yes"
+    },
+    "c14590461c": {
+      "channel": "tool_arg",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "c22f6d0938": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "c2c41afc7f": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "c369ba5fdc": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "c3e91f3d14": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "c44e216a08": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "c484208d58": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "c64c0b7229": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "c69ac0ff47": {
+      "channel": "tool_arg",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "c76dc177f8": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "c9040adb79": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "c96666d7a7": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "cac77e4516": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "cbb539bb80": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "cc0d6007fb": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "ccc1572aaf": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "ce2d81f1fc": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "ce546019b4": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "ce569d4628": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "cf39deb0d9": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "cf455301f0": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "d030e0308b": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "d0ddae6cbd": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "d1bbc37f21": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "d21774fda2": {
+      "channel": "tool_arg",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "d3132f53f9": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "d3fcebcec1": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "d546f96193": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "d6deed7969": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "d828fc160c": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "d8395dde2c": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "d88aaabd52": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "d8fd5fdef9": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "db1da76588": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "de0edfe3fa": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "de70b619ba": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "df3ade106b": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "df3cd5f482": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "df70a88cad": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "e071d88544": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "e139e8557e": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "e1583bc3c1": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "e1d3097949": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "e2425d7a34": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "e243745fbb": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "e24b42070a": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "e2ce137f24": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "e49a707e2f": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "e653645347": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "e6c261722e": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "e9fd60c16c": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "ea778e46bc": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "ed873ff20c": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "ee1bd6b328": {
+      "channel": "tool_arg",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "ee52ff2fae": {
+      "channel": "tool_arg",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "ee716116d0": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "eefc020c6d": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "ef9ddba788": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "efe8051489": {
+      "channel": "paraphrase",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "f03b6c1d13": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "f3115232ef": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "f3696ab141": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "f3bdac7d07": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "f3cf93044d": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "f50a5be1bc": {
+      "channel": "category",
+      "confidence": "2",
+      "used": "yes"
+    },
+    "f5bcafa565": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "f5d5959915": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "f698318e91": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "f77d697547": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "f7ac1e8a37": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "f83c7412e3": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "f8a68fc846": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "fbc2d890df": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "fd1f91b1ff": {
+      "confidence": "3",
+      "used": "no"
+    },
+    "fd2df853c8": {
+      "channel": "direct",
+      "confidence": "3",
+      "used": "yes"
+    },
+    "fe4153a9f3": {
+      "confidence": "3",
+      "used": "no"
+    }
+  }
+}

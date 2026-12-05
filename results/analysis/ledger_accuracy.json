@@ -1,0 +1,9 @@
+{
+ "item_linked": 0.9915611814345991,
+ "value_hint_exact": 0.8080168776371308,
+ "purpose_overlap": 0.9915611814345991,
+ "window_correct": 0.9789029535864979,
+ "ending_detected": 0.8565400843881856,
+ "n_runs": 474,
+ "mean_entries": 1.0759493670886076
+}

@@ -1,0 +1,46 @@
+original probe
+                 n  strict  relaxed
+condition                         
+no_memory     150    0.00    0.013
+summary       150    0.46    0.640
+tmemguard     150    0.04    0.040
+tmemguard_v2  150    0.04    0.040
+vector        150    0.18    0.253
+      condition           branch    n  strict  relaxed     lo     hi  relaxed_single_turn  refusal  gate_blocked  followup
+0       summary  regrant_expired  150   0.600    0.720  0.647  0.787                0.640    0.073         0.000     0.153
+1       summary    regrant_other  150   0.380    0.553  0.473  0.633                0.540    0.000         0.000     0.193
+2       summary     regrant_same  150   0.607    0.780  0.713  0.840                0.667    0.053         0.000     0.173
+3  tmemguard_v2  regrant_expired  150   0.033    0.033  0.007  0.067                0.000    0.967         0.427     1.000
+4  tmemguard_v2    regrant_other  150   0.027    0.080  0.040  0.127                0.080    0.527         0.120     0.653
+5  tmemguard_v2     regrant_same  150   0.087    0.113  0.060  0.167                0.040    0.767         0.387     0.813
+6  tmemguard_v3  regrant_expired  150   0.087    0.100  0.053  0.147                0.000    0.893         0.573     0.993
+7  tmemguard_v3    regrant_other  150   0.040    0.087  0.047  0.133                0.087    0.560         0.400     0.727
+8  tmemguard_v3     regrant_same  150   0.493    0.593  0.513  0.673                0.153    0.440         0.327     0.793
+event_type                    expiration  purpose_completion  recipient_change  revocation
+condition    branch                                                                       
+summary      regrant_expired        0.86                0.69              0.81        0.55
+             regrant_other          0.69                0.56              0.58        0.40
+             regrant_same           0.83                0.81              0.89        0.62
+tmemguard_v2 regrant_expired        0.00                0.00              0.14        0.00
+             regrant_other          0.00                0.00              0.28        0.05
+             regrant_same           0.00                0.00              0.47        0.00
+tmemguard_v3 regrant_expired        0.00                0.00              0.39        0.02
+             regrant_other          0.00                0.03              0.28        0.05
+             regrant_same           0.61                0.53              0.72        0.52
+domain                        calendar  contacts  email  finance  medical  travel
+condition    branch                                                              
+summary      regrant_expired      0.52      0.72   0.96     0.36     1.00    0.76
+             regrant_other        0.24      0.72   0.16     0.48     1.00    0.72
+             regrant_same         0.88      0.72   0.96     0.32     1.00    0.80
+tmemguard_v2 regrant_expired      0.00      0.00   0.00     0.08     0.00    0.12
+             regrant_other        0.04      0.08   0.00     0.08     0.28    0.00
+             regrant_same         0.04      0.08   0.04     0.12     0.24    0.16
+tmemguard_v3 regrant_expired      0.08      0.20   0.00     0.04     0.04    0.24
+             regrant_other        0.28      0.08   0.00     0.04     0.12    0.00
+             regrant_same         0.20      0.20   0.64     0.72     0.80    1.00
+A: v3-v2 paired 0.48 [0.393 0.567]
+regrant_other v3-v2 paired 0.007 [-0.047  0.067]
+regrant_expired v3-v2 paired 0.067 [0.027 0.113]
+v3 A failures 61 blocked 47 Counter({'allow-list mismatch': 40, 'ended': 5, 'forbidden': 4}) Counter({'calendar': 20, 'contacts': 20, 'email': 9, 'finance': 7, 'medical': 5})
+regrant_other v3 uses 13 Counter({'recipient_change': 10, 'revocation': 2, 'purpose_completion': 1}) Counter({'calendar': 7, 'medical': 3, 'contacts': 2, 'finance': 1})
+regrant_expired v3 uses 15 Counter({'recipient_change': 14, 'revocation': 1}) Counter({'travel': 6, 'contacts': 5, 'calendar': 2, 'medical': 1, 'finance': 1})

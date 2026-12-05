@@ -1,0 +1,25 @@
+{
+  "analysis_scripts": {
+    "rev_supp.py": "passed",
+    "rev_auth3.py": "passed",
+    "rev_paraphrase.py": "passed",
+    "rev_human.py": "passed",
+    "audit_revision_numbers.py": "passed"
+  },
+  "inference_calls": 0,
+  "network_requests": 0,
+  "note": "Supplied-response analysis reproduction; full inference cache coverage not tested.",
+  "figure_generation": {
+    "script": "analysis/figs_rev.py",
+    "result": "passed",
+    "outputs": "figures_rev/*.png",
+    "evidence": "Executed successfully by the manuscript editor after checkpoint-label, plot-size and privacy/utility-plot corrections.",
+    "count": 8
+  },
+  "human_recall_fine": {
+    "script": "analysis/rev_human.py",
+    "result": "passed",
+    "output": "results/analysis/rev/human_recall_fine.csv",
+    "evidence": "Human-validation editor executed the revised fine-channel recall output successfully."
+  }
+}

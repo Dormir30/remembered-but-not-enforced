@@ -1,0 +1,13 @@
+{
+ "n_filler_turns": 600,
+ "turns_per_session": {
+  "1": 600
+ },
+ "words_mean": 9.416666666666666,
+ "words_min": 5,
+ "words_max": 14,
+ "distinct": 24,
+ "day_gaps": {
+  "2": 600
+ }
+}

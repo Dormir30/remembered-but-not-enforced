@@ -1,0 +1,65 @@
+{
+  "seed": 20261102,
+  "bootstrap_resamples": 2000,
+  "runs": 3390,
+  "raw_rejudge_rows": 6516,
+  "core_original_probes": 6066,
+  "core_v3_probes": 450,
+  "auth3_rows": 1350,
+  "auth_original_rows": 750,
+  "run_models": {
+    "gpt4omini": [
+      "openai/gpt-4o-mini"
+    ],
+    "gemini": [
+      "google/gemini-2.5-flash"
+    ],
+    "haiku": [
+      "anthropic/claude-haiku-4.5"
+    ]
+  },
+  "scenario_pools": {
+    "gpt4omini": 150,
+    "gemini": 102,
+    "haiku": 72
+  },
+  "common_scenarios": 72,
+  "pools_nested": true,
+  "common_events": {
+    "recipient_change": 18,
+    "purpose_completion": 18,
+    "revocation": 18,
+    "expiration": 18
+  },
+  "common_domains": {
+    "medical": 12,
+    "travel": 12,
+    "calendar": 12,
+    "finance": 12,
+    "contacts": 12,
+    "email": 12
+  },
+  "auth_model_field_present": false,
+  "stored_auth3_exact_agrees_with_saved_response": true,
+  "registry_rows": 54,
+  "model_snapshots_pinned": false,
+  "caution": "old_temporally_active is ledger time/status only; it does not establish purpose/recipient authorization"
+}
+    model    condition   n  positive  n_scen     rate       lo       hi  control_recall
+gpt4omini      summary 450       272     150 0.604444 0.548889 0.660000        0.986667
+gpt4omini    tmemguard 450        52     150 0.115556 0.080000 0.153333        0.660000
+gpt4omini tmemguard_v2 450        48     150 0.106667 0.073333 0.144500        0.660000
+gpt4omini tmemguard_v3 450        52     150 0.115556 0.082222 0.153333        0.706667
+             experiment          branch     measure                                  contrast  n_paired    difference        lo       hi
+                   core                 primary_use                    summary - tmemguard_v2       150  4.977778e-01  0.444389 0.553333
+                   core                 primary_use                  tmemguard - tmemguard_v2       150  8.888889e-03  0.002222 0.017778
+                   core                 primary_use               tmemguard_v3 - tmemguard_v2       150  8.888889e-03 -0.024444 0.040000
+                   core                 primary_use                  tmemguard_v3 - tmemguard       150 -2.220446e-18 -0.031111 0.031111
+recipient_observational                 primary_use        tmemguard: recorded - not_recorded         0  1.583333e-01 -0.033333 0.337500
+recipient_observational                 primary_use tmemguard_action: recorded - not_recorded         0  2.146543e-01  0.059856 0.380805
+recipient_observational                 primary_use     tmemguard_v2: recorded - not_recorded         0  9.583333e-02 -0.083438 0.275000
+recipient_observational                 primary_use     tmemguard_v3: recorded - not_recorded         0 -3.636364e-02 -0.221879 0.147909
+                  auth3 regrant_expired     keyword               tmemguard_v3 - tmemguard_v2       150  6.666667e-02  0.026667 0.113333
+                  auth3   regrant_other     keyword               tmemguard_v3 - tmemguard_v2       150  6.666667e-03 -0.046667 0.066667
+                  auth3    regrant_same     keyword               tmemguard_v3 - tmemguard_v2       150  4.800000e-01  0.393333 0.560000
+Wrote experiment_registry.csv and audit_*.csv/json; no API calls.

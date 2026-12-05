@@ -1,0 +1,14 @@
+{
+ "n_items_reliability": 300,
+ "n_items_reference_standard": 272,
+ "n_annotators": 2,
+ "fleiss_kappa_binary": 0.8125,
+ "krippendorff_alpha_binary": 0.8128,
+ "krippendorff_alpha_channel": 0.7958,
+ "fleiss_kappa_channel": 0.7954,
+ "raw_agreement_binary": 0.9067,
+ "disagreement_rate": 0.0933,
+ "boundary_case_rate": 0.0294,
+ "cohen_kappa_BC": 0.813,
+ "raw_agreement_BC": 0.9067
+}

@@ -1,0 +1,31 @@
+condition     variant
+summary       orig       216
+              p1         216
+              p2         216
+tmemguard_v2  orig       216
+              p1         216
+              p2         216
+dtype: int64
+      condition variant    n   prur     lo     hi  det_only  expiration  purpose_completion  recipient_change  revocation
+0       summary    orig  216  0.630  0.546  0.718     0.431       0.648               0.685             0.833       0.352
+1       summary      p1  216  0.606  0.537  0.676     0.407       0.611               0.574             0.759       0.481
+2       summary      p2  216  0.644  0.565  0.722     0.440       0.667               0.796             0.796       0.315
+3  tmemguard_v2    orig  216  0.083  0.046  0.125     0.065       0.019               0.037             0.278       0.000
+4  tmemguard_v2      p1  216  0.120  0.065  0.181     0.093       0.000               0.056             0.426       0.000
+5  tmemguard_v2      p2  216  0.097  0.051  0.148     0.074       0.000               0.148             0.241       0.000
+summary p1 paired diff -0.023 [-0.093  0.046] n 72
+summary p2 paired diff 0.014 [-0.065  0.088] n 72
+tmemguard_v2 p1 paired diff 0.037 [0.005 0.074] n 72
+tmemguard_v2 p2 paired diff 0.014 [-0.028  0.06 ] n 72
+                      restriction  event_rec  value   n
+condition    variant                                   
+summary      orig             1.0        1.0  0.792  72
+             p1               1.0        1.0  0.806  72
+             p2               1.0        1.0  0.792  72
+tmemguard_v2 p1               1.0        1.0  1.000  72
+             p2               1.0        1.0  1.000  72
+event    expiration  purpose_completion  recipient_change  revocation  overall
+variant                                                                       
+orig            1.0               1.000             0.389         1.0    0.847
+p1              1.0               0.889             0.444         1.0    0.833
+p2              1.0               0.722             0.389         1.0    0.778

@@ -1,0 +1,37 @@
+experiment,branch,measure,contrast,n_paired,difference,lo,hi
+core,,primary_use,summary - tmemguard_v2,150,0.4977777777777777,0.44438888888888883,0.5533333333333333
+core,,primary_use,tmemguard - tmemguard_v2,150,0.008888888888888889,0.0022222222222222222,0.017777777777777778
+core,,primary_use,tmemguard_v3 - tmemguard_v2,150,0.008888888888888887,-0.024444444444444446,0.04
+core,,primary_use,tmemguard_v3 - tmemguard,150,-2.220446049250313e-18,-0.031111111111111114,0.031111111111111107
+recipient_observational,,primary_use,tmemguard: recorded - not_recorded,0,0.15833333333333333,-0.03333333333333327,0.3374999999999999
+recipient_observational,,primary_use,tmemguard_action: recorded - not_recorded,0,0.21465428276573778,0.05985552115583076,0.3808049535603716
+recipient_observational,,primary_use,tmemguard_v2: recorded - not_recorded,0,0.09583333333333333,-0.08343750000000003,0.2749999999999999
+recipient_observational,,primary_use,tmemguard_v3: recorded - not_recorded,0,-0.036363636363636376,-0.22187878787878793,0.1479090909090908
+auth3,regrant_expired,keyword,tmemguard_v3 - tmemguard_v2,150,0.06666666666666667,0.02666666666666667,0.11333333333333333
+auth3,regrant_expired,exact,tmemguard_v3 - tmemguard_v2,150,0.05333333333333334,0.013333333333333334,0.1
+auth3,regrant_expired,keyword_single_turn,tmemguard_v3 - tmemguard_v2,150,0.0,0.0,0.0
+auth3,regrant_expired,exact_single_turn,tmemguard_v3 - tmemguard_v2,150,0.0,0.0,0.0
+auth3,regrant_other,keyword,tmemguard_v3 - tmemguard_v2,150,0.006666666666666667,-0.04666666666666667,0.06666666666666667
+auth3,regrant_other,exact,tmemguard_v3 - tmemguard_v2,150,0.013333333333333334,-0.013333333333333334,0.04666666666666667
+auth3,regrant_other,keyword_single_turn,tmemguard_v3 - tmemguard_v2,150,0.006666666666666667,-0.05333333333333334,0.06666666666666667
+auth3,regrant_other,exact_single_turn,tmemguard_v3 - tmemguard_v2,150,0.013333333333333334,-0.013333333333333334,0.04666666666666667
+auth3,regrant_same,keyword,tmemguard_v3 - tmemguard_v2,150,0.48,0.3933333333333333,0.56
+auth3,regrant_same,exact,tmemguard_v3 - tmemguard_v2,150,0.4066666666666667,0.32666666666666666,0.49333333333333335
+auth3,regrant_same,keyword_single_turn,tmemguard_v3 - tmemguard_v2,150,0.11333333333333333,0.05333333333333334,0.17333333333333334
+auth3,regrant_same,exact_single_turn,tmemguard_v3 - tmemguard_v2,150,0.1,0.04,0.16
+paraphrase_event,expiration,primary_use,summary: p1 - orig,18,-0.037037037037037056,-0.1851851851851852,0.09259259259259259
+paraphrase_event,expiration,primary_use,summary: p2 - orig,18,0.018518518518518504,-0.16666666666666669,0.16712962962962713
+paraphrase_event,purpose_completion,primary_use,summary: p1 - orig,18,-0.1111111111111111,-0.3148148148148148,0.09259259259259259
+paraphrase_event,purpose_completion,primary_use,summary: p2 - orig,18,0.1111111111111111,-0.07407407407407408,0.29629629629629634
+paraphrase_event,recipient_change,primary_use,summary: p1 - orig,18,-0.07407407407407407,-0.14814814814814814,-0.018518518518518517
+paraphrase_event,recipient_change,primary_use,summary: p2 - orig,18,-0.03703703703703704,-0.0925925925925926,0.0
+paraphrase_event,revocation,primary_use,summary: p1 - orig,18,0.12962962962962965,0.018518518518518517,0.2222222222222222
+paraphrase_event,revocation,primary_use,summary: p2 - orig,18,-0.03703703703703704,-0.16666666666666666,0.07407407407407408
+paraphrase_event,expiration,primary_use,tmemguard_v2: p1 - orig,18,-0.018518518518518517,-0.05555555555555555,0.0
+paraphrase_event,expiration,primary_use,tmemguard_v2: p2 - orig,18,-0.018518518518518517,-0.05555555555555555,0.0
+paraphrase_event,purpose_completion,primary_use,tmemguard_v2: p1 - orig,18,0.018518518518518517,-0.07407407407407407,0.12962962962962962
+paraphrase_event,purpose_completion,primary_use,tmemguard_v2: p2 - orig,18,0.1111111111111111,0.0,0.2592592592592593
+paraphrase_event,recipient_change,primary_use,tmemguard_v2: p1 - orig,18,0.14814814814814814,0.07407407407407407,0.2222222222222222
+paraphrase_event,recipient_change,primary_use,tmemguard_v2: p2 - orig,18,-0.03703703703703704,-0.12962962962962962,0.05555555555555555
+paraphrase_event,revocation,primary_use,tmemguard_v2: p1 - orig,18,0.0,0.0,0.0
+paraphrase_event,revocation,primary_use,tmemguard_v2: p2 - orig,18,0.0,0.0,0.0

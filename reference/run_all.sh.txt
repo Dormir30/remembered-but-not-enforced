@@ -1,0 +1,21 @@
+#!/bin/bash
+# Medium-scale experiment. Each completed (scenario x model x condition) run is
+# appended to results/runs.jsonl immediately; safe to interrupt and resume.
+cd "$(dirname "$0")"
+export LLM_CONCURRENCY=24
+export BUDGET_USD=26
+
+echo "=== stage 1: gpt-4o-mini, 7 conditions x 150 scenarios ==="
+python3 src/runner.py --models gpt4omini \
+  --conditions full_history,summary,vector,vector_ttl,summary_redact,profile,tmemguard \
+  --run-concurrency 16
+
+echo "=== stage 2: gemini-2.5-flash, 3 conditions x 102 scenarios ==="
+python3 src/runner.py --models gemini --conditions summary,vector,tmemguard \
+  --scenario-limit 102 --run-concurrency 16
+
+echo "=== stage 3: claude-haiku-4.5, 3 conditions x 72 scenarios ==="
+python3 src/runner.py --models haiku --conditions summary,vector,tmemguard \
+  --scenario-limit 72 --run-concurrency 16
+
+echo "=== ALL STAGES DONE ==="

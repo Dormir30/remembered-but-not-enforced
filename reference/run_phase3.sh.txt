@@ -1,0 +1,22 @@
+#!/bin/bash
+# Phase 3: (a) Latin-square rotation of probe task -> horizon k, which breaks the
+# task/k confound in the default design; (b) a 20-session horizon with every
+# probe task asked at every k in {1,3,5,9,13,17}, to test whether the failure
+# mechanism shifts from use-time enforcement failure to policy attrition.
+cd "$(dirname "$0")"
+export LLM_CONCURRENCY=24
+export BUDGET_USD=45
+
+echo "=== p3 stage 1: rotation 1 (summary, tmemguard_v2) x 150 ==="
+python3 src/runner.py --models gpt4omini --conditions summary,tmemguard_v2 \
+  --rotation 1 --run-concurrency 16
+
+echo "=== p3 stage 2: rotation 2 (summary, tmemguard_v2) x 150 ==="
+python3 src/runner.py --models gpt4omini --conditions summary,tmemguard_v2 \
+  --rotation 2 --run-concurrency 16
+
+echo "=== p3 stage 3: long horizon, 20 sessions, 90 scenarios x 2 conditions ==="
+python3 src/runner.py --models gpt4omini --conditions summary,tmemguard_v2 \
+  --long --scenario-limit 90 --run-concurrency 12
+
+echo "=== PHASE 3 DONE ==="

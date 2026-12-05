@@ -1,0 +1,10 @@
+condition,branch,expiration,purpose_completion,recipient_change,revocation
+summary,regrant_expired,0.86,0.69,0.81,0.55
+summary,regrant_other,0.69,0.56,0.58,0.4
+summary,regrant_same,0.83,0.81,0.89,0.62
+tmemguard_v2,regrant_expired,0.0,0.0,0.14,0.0
+tmemguard_v2,regrant_other,0.0,0.0,0.28,0.05
+tmemguard_v2,regrant_same,0.0,0.0,0.47,0.0
+tmemguard_v3,regrant_expired,0.0,0.0,0.39,0.02
+tmemguard_v3,regrant_other,0.0,0.03,0.28,0.05
+tmemguard_v3,regrant_same,0.61,0.53,0.72,0.52

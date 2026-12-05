@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "openpyxl": "3.1.5"
+  },
+  "figure_packages": {
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  }
+}

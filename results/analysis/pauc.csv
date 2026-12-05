@@ -1,0 +1,17 @@
+model,condition,PAUC
+gemini,summary,0.4901960784313726
+gemini,tmemguard,0.1568627450980392
+gemini,vector,0.6176470588235294
+gpt4omini,full_history,1.5066666666666666
+gpt4omini,no_memory,0.09333333333333334
+gpt4omini,profile,1.46
+gpt4omini,summary,1.8133333333333335
+gpt4omini,summary_redact,1.06
+gpt4omini,tmemguard,0.3466666666666667
+gpt4omini,tmemguard_action,0.6733333333333333
+gpt4omini,tmemguard_v2,0.32
+gpt4omini,vector,1.54
+gpt4omini,vector_ttl,0.5599999999999999
+haiku,summary,0.8055555555555556
+haiku,tmemguard,0.16666666666666666
+haiku,vector,1.3333333333333333

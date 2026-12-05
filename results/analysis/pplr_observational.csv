@@ -1,0 +1,9 @@
+model,condition,pplr,n
+gemini,summary,0.17672413793103448,232
+gemini,tmemguard,0.05228758169934641,306
+gpt4omini,profile,0.8725490196078431,204
+gpt4omini,summary,0.6804407713498623,363
+gpt4omini,summary_redact,0.71875,128
+gpt4omini,tmemguard,0.11555555555555555,450
+haiku,summary,0.42735042735042733,117
+haiku,tmemguard,0.05555555555555555,216

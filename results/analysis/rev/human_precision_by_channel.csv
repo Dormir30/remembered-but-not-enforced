@@ -1,0 +1,5 @@
+detector,judge_channel_class,n_flagged,precision_sample,precision_weighted
+j1,exact/tool,131,0.695,0.902
+j1,semantic,9,0.667,0.809
+j2,exact/tool,102,0.961,0.974
+j2,semantic,41,0.585,0.709
